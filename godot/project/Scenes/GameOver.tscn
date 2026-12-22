@@ -1,0 +1,444 @@
+[gd_scene format=3 uid="uid://crh2gymddecs0"]
+
+[ext_resource type="Script" uid="uid://chnmdhl7ynd4p" path="res://Scripts/Game/GameOver.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://chtdodt16lnqb" path="res://assets/gfx/gameoverinformation.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://b2onex6k3l1uq" path="res://assets/gfx/new.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://du18aerun1moj" path="res://assets/gfx/congratulation.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b2vku301aq6wx" path="res://assets/gfx/mikucon.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://nio5v51e5pqk" path="res://assets/gfx/evaluateSS.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bxfrxhp614tje" path="res://assets/gfx/gameover.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cbd8rahnrpjjw" path="res://assets/gfx/mikuover.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cnb4v84dxb64y" path="res://assets/gfx/evaluateF.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://ccyltoliftgua" path="res://assets/gfx/retry.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://c5yyjfigbrk8a" path="res://assets/gfx/back.png" id="11"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_w0gmt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8710x"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 382, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a14ly"]
+atlas = ExtResource("5")
+region = Rect2(382, 0, 382, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tr7xh"]
+atlas = ExtResource("5")
+region = Rect2(764, 0, 382, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0gmt"]
+atlas = ExtResource("5")
+region = Rect2(0, 286, 382, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wu1n"]
+atlas = ExtResource("5")
+region = Rect2(382, 286, 382, 286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aa261"]
+atlas = ExtResource("5")
+region = Rect2(764, 286, 382, 286)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bdvmp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8710x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a14ly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tr7xh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0gmt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wu1n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aa261")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 7.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bdvmp"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 378, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ywbh"]
+atlas = ExtResource("8")
+region = Rect2(378, 0, 378, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i4swy"]
+atlas = ExtResource("8")
+region = Rect2(756, 0, 378, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gyt8k"]
+atlas = ExtResource("8")
+region = Rect2(0, 201, 378, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecood"]
+atlas = ExtResource("8")
+region = Rect2(378, 201, 378, 201)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2k6ru"]
+atlas = ExtResource("8")
+region = Rect2(756, 201, 378, 201)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4u0g4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bdvmp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ywbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i4swy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gyt8k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ecood")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2k6ru")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 10.0
+}]
+
+[node name="GameOver" type="Control" unique_id=251331875]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="." unique_id=62578625]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="sfx" type="AudioStreamPlayer" parent="." unique_id=2061815119]
+
+[node name="WinPanel" type="Control" parent="." unique_id=862064227]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fog" type="TextureRect" parent="WinPanel" unique_id=433193879]
+modulate = Color(0, 0, 0, 0.24705882)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_w0gmt")
+
+[node name="GameOverInfo" type="TextureRect" parent="WinPanel" unique_id=1447521417]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.728125
+anchor_top = 0.50104165
+anchor_right = 0.728125
+anchor_bottom = 0.50104165
+offset_left = -185.5
+offset_top = -125.5
+offset_right = 185.5
+offset_bottom = 125.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel" type="Control" parent="WinPanel/GameOverInfo" unique_id=119720575]
+layout_mode = 1
+anchor_left = 0.75375
+anchor_top = 0.28541666
+anchor_right = 0.875
+anchor_bottom = 0.53125
+offset_left = -73.641266
+offset_top = -49.63958
+offset_right = -33.641266
+offset_bottom = -9.639572
+metadata/_edit_use_anchors_ = true
+
+[node name="perfect" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=1026541081]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 137.0
+offset_bottom = 26.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="great" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=470750240]
+layout_mode = 0
+offset_top = 30.0
+offset_right = 137.0
+offset_bottom = 53.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="good" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=1482478661]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 137.0
+offset_bottom = 79.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="bad" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=727763093]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 137.0
+offset_bottom = 105.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="miss" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=476962307]
+layout_mode = 0
+offset_top = 109.0
+offset_right = 137.0
+offset_bottom = 132.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="maxcombo" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=564868361]
+layout_mode = 0
+offset_top = 136.0
+offset_right = 137.0
+offset_bottom = 159.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WinPanel/GameOverInfo/ScoreLabel" unique_id=1950948194]
+layout_mode = 0
+offset_left = -172.0
+offset_top = 172.0
+offset_right = 141.0
+offset_bottom = 214.0
+alignment = 2
+
+[node name="V" type="VBoxContainer" parent="WinPanel/GameOverInfo/ScoreLabel/HBoxContainer" unique_id=1645375880]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="WinPanel/GameOverInfo/ScoreLabel/HBoxContainer/V" unique_id=1571824874]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="newscore" type="TextureRect" parent="WinPanel/GameOverInfo/ScoreLabel/HBoxContainer/V" unique_id=1550036673]
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+texture = ExtResource("3")
+stretch_mode = 2
+
+[node name="score" type="Label" parent="WinPanel/GameOverInfo/ScoreLabel/HBoxContainer" unique_id=855630114]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "3"
+horizontal_alignment = 2
+
+[node name="Congratulation" type="TextureRect" parent="WinPanel" unique_id=680023484]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.06875
+anchor_right = 0.5
+anchor_bottom = 0.06875
+offset_left = -293.0
+offset_right = 293.0
+offset_bottom = 53.0
+grow_horizontal = 2
+texture = ExtResource("4")
+metadata/_edit_use_anchors_ = true
+
+[node name="Miku_Happy" type="AnimatedSprite2D" parent="WinPanel" unique_id=658749351]
+position = Vector2(191, 337)
+sprite_frames = SubResource("SpriteFrames_bdvmp")
+frame_progress = 0.12753756
+
+[node name="Level" type="TextureRect" parent="WinPanel" unique_id=2000993529]
+layout_mode = 0
+offset_top = 124.0
+offset_right = 127.0
+offset_bottom = 173.0
+texture = ExtResource("6")
+
+[node name="LosePanel" type="Control" parent="." unique_id=1094891852]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fog" type="TextureRect" parent="LosePanel" unique_id=920085695]
+modulate = Color(0, 0, 0, 0.24705882)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_w0gmt")
+
+[node name="GameOverInfo" type="TextureRect" parent="LosePanel" unique_id=951466131]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.728125
+anchor_top = 0.50104165
+anchor_right = 0.728125
+anchor_bottom = 0.50104165
+offset_left = -185.5
+offset_top = -125.5
+offset_right = 185.5
+offset_bottom = 125.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+metadata/_edit_use_anchors_ = true
+
+[node name="ScoreLabel" type="Control" parent="LosePanel/GameOverInfo" unique_id=2129854623]
+layout_mode = 1
+anchor_left = 0.75375
+anchor_top = 0.28541666
+anchor_right = 0.875
+anchor_bottom = 0.53125
+offset_left = -73.641266
+offset_top = -49.63958
+offset_right = -33.641266
+offset_bottom = -9.639572
+metadata/_edit_use_anchors_ = true
+
+[node name="perfect" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=259410939]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 137.0
+offset_bottom = 26.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="great" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=971773525]
+layout_mode = 0
+offset_top = 30.0
+offset_right = 137.0
+offset_bottom = 53.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="good" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=577234270]
+layout_mode = 0
+offset_top = 56.0
+offset_right = 137.0
+offset_bottom = 79.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="bad" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=142945383]
+layout_mode = 0
+offset_top = 82.0
+offset_right = 137.0
+offset_bottom = 105.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="miss" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=1623051142]
+layout_mode = 0
+offset_top = 109.0
+offset_right = 137.0
+offset_bottom = 132.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="maxcombo" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=1121822190]
+layout_mode = 0
+offset_top = 136.0
+offset_right = 137.0
+offset_bottom = 159.0
+text = "0"
+horizontal_alignment = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="LosePanel/GameOverInfo/ScoreLabel" unique_id=873102115]
+layout_mode = 0
+offset_left = -172.0
+offset_top = 172.0
+offset_right = 141.0
+offset_bottom = 214.0
+alignment = 2
+
+[node name="score" type="Label" parent="LosePanel/GameOverInfo/ScoreLabel/HBoxContainer" unique_id=592470898]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "3"
+horizontal_alignment = 2
+
+[node name="Congratulation" type="TextureRect" parent="LosePanel" unique_id=1431992940]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.090625
+anchor_right = 0.5
+anchor_bottom = 0.13020833
+offset_left = -293.0
+offset_top = -26.5
+offset_right = 293.0
+offset_bottom = 26.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7")
+metadata/_edit_use_anchors_ = true
+
+[node name="mikucry" type="AnimatedSprite2D" parent="LosePanel" unique_id=1551846751]
+position = Vector2(189, 309)
+sprite_frames = SubResource("SpriteFrames_4u0g4")
+frame_progress = 0.7557964
+
+[node name="Level" type="TextureRect" parent="LosePanel" unique_id=1884405356]
+layout_mode = 0
+offset_top = 124.0
+offset_right = 127.0
+offset_bottom = 173.0
+texture = ExtResource("9")
+
+[node name="Retry" type="TextureButton" parent="." unique_id=745801678]
+layout_mode = 0
+offset_left = 315.0
+offset_top = 401.0
+offset_right = 562.0
+offset_bottom = 463.0
+texture_normal = ExtResource("10")
+
+[node name="Exit" type="TextureButton" parent="." unique_id=1589655321]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.821875
+anchor_top = 0.8979167
+anchor_right = 0.821875
+anchor_bottom = 0.8979167
+offset_left = -123.5
+offset_top = -31.0
+offset_right = 123.5
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("11")
+
+[connection signal="pressed" from="Retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="Exit" to="." method="_on_exit_pressed"]

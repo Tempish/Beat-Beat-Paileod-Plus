@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b5xp2h56tn0q3"]
+
+[ext_resource type="Texture2D" uid="uid://cu4bxv3vw2cw1" path="res://assets/gfx/lianxian.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ffcl36q1rs0" path="res://assets/gfx/slash.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cjsvdlue63bkc" path="res://assets/gfx/move_glass.png" id="3"]
+
+[sub_resource type="Animation" id="Animation_qr8i8"]
+resource_name = "move"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4mvlp"]
+_data = {
+&"move": SubResource("Animation_qr8i8")
+}
+
+[node name="Move" type="Node2D" unique_id=907526466]
+
+[node name="trilho" type="Sprite2D" parent="." unique_id=988376499]
+texture = ExtResource("1")
+
+[node name="Slash" type="Sprite2D" parent="." unique_id=442546842]
+position = Vector2(-56, -1)
+texture = ExtResource("2")
+
+[node name="Move" type="Sprite2D" parent="." unique_id=1201568452]
+position = Vector2(-58, -2)
+texture = ExtResource("3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=363490980]
+libraries/ = SubResource("AnimationLibrary_4mvlp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=573695730]

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SongData" format=3 uid="uid://bq5wv0yvq2spe"]
+
+[ext_resource type="Texture2D" uid="uid://c22nm6xk0livj" path="res://Songs/mv1/background.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cwwf7wjdepjwv" path="res://Songs/mv1/icon.png" id="2"]
+[ext_resource type="AudioStream" uid="uid://dgc2a1jqidhas" path="res://Songs/mv1/sample.mp3" id="3"]
+[ext_resource type="Script" uid="uid://x4jlwwtw2l6i" path="res://Scripts/Game/SongData.gd" id="4"]
+[ext_resource type="VideoStream" uid="uid://c21pg6c24b6ak" path="res://Songs/mv1/mv.ogv" id="5"]
+
+[resource]
+script = ExtResource("4")
+title = "World"
+cover_image = ExtResource("2")
+background_image = ExtResource("1")
+preview_audio = ExtResource("3")
+video_file = ExtResource("5")
+beatmap_easy = "res://Songs/mv1/easy.btm"
+beatmap_normal = "res://Songs/mv1/normal.btm"
+beatmap_hard = "res://Songs/mv1/hard.btm"
+normal_stars = 4
+hard_stars = 5
+metadata/_custom_type_script = "uid://x4jlwwtw2l6i"

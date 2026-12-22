@@ -1,0 +1,181 @@
+[gd_scene format=3 uid="uid://b2qsy67e2isab"]
+
+[ext_resource type="Script" uid="uid://comuyor8awtcs" path="res://Scripts/UI/Title.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bg2oc3iqdwxd0" path="res://assets/gfx/background.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cmhy2bloguo7p" path="res://assets/gfx/titlebackground.png" id="3"]
+[ext_resource type="AudioStream" uid="uid://s1yacinjamv1" path="res://assets/mfx/melt.mp3" id="4"]
+[ext_resource type="Texture2D" uid="uid://csekovt0u8jxf" path="res://assets/gfx/mikubody.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dt8505ekifvdm" path="res://assets/gfx/mikumouth.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cs8w0ex87i3r5" path="res://assets/gfx/title.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://5tv0fpyp3bpm" path="res://assets/gfx/startbutton.png" id="8"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_6vd4x"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n82rj"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 496, 395)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0061g"]
+atlas = ExtResource("5")
+region = Rect2(496, 0, 496, 395)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8mikk"]
+atlas = ExtResource("5")
+region = Rect2(992, 0, 496, 395)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sqelc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n82rj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0061g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8mikk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 0.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqelc"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 39, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w5sh6"]
+atlas = ExtResource("6")
+region = Rect2(39, 0, 39, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o1e67"]
+atlas = ExtResource("6")
+region = Rect2(78, 0, 39, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycay6"]
+atlas = ExtResource("6")
+region = Rect2(117, 0, 39, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsy20"]
+atlas = ExtResource("6")
+region = Rect2(156, 0, 39, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_07cxn"]
+atlas = ExtResource("6")
+region = Rect2(195, 0, 39, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jqemp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sqelc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w5sh6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o1e67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycay6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bsy20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_07cxn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 0.0
+}]
+
+[node name="TitleScreen" type="Control" unique_id=2068441172]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="TitleBackground" type="TextureRect" parent="." unique_id=1148522639]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="Vocaloids" type="TextureRect" parent="." unique_id=2137384469]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="BlackBackground" type="TextureRect" parent="." unique_id=1891717789]
+modulate = Color(0, 0, 0, 0.6745098)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_6vd4x")
+
+[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=307710616]
+stream = ExtResource("4")
+
+[node name="GameLayer" type="CanvasLayer" parent="." unique_id=1862527842]
+
+[node name="MikuEntity" type="Control" parent="GameLayer" unique_id=1390014310]
+layout_mode = 3
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 247.0
+offset_top = 42.0
+offset_right = 547.0
+offset_bottom = 62.0
+grow_vertical = 2
+size_flags_horizontal = 0
+
+[node name="MikuBody" type="AnimatedSprite2D" parent="GameLayer/MikuEntity" unique_id=144146685]
+sprite_frames = SubResource("SpriteFrames_sqelc")
+
+[node name="MikuMouth" type="AnimatedSprite2D" parent="GameLayer/MikuEntity" unique_id=943549487]
+position = Vector2(-36, -23.5)
+sprite_frames = SubResource("SpriteFrames_jqemp")
+frame = 1
+frame_progress = 0.4418083
+
+[node name="UI_Layout" type="VBoxContainer" parent="." unique_id=668791943]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLogo" type="TextureRect" parent="UI_Layout" unique_id=1768476086]
+layout_mode = 2
+texture = ExtResource("7")
+
+[node name="Spacer" type="Control" parent="UI_Layout" unique_id=48374745]
+custom_minimum_size = Vector2(0, 250)
+layout_mode = 2
+
+[node name="StartButton" type="TextureButton" parent="UI_Layout" unique_id=1342423685]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+texture_normal = ExtResource("8")
+
+[connection signal="pressed" from="UI_Layout/StartButton" to="." method="_on_start_button_pressed"]

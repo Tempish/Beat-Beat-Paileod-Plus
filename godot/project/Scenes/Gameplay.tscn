@@ -1,0 +1,211 @@
+[gd_scene format=3 uid="uid://cc8pv414rq5x0"]
+
+[ext_resource type="Script" uid="uid://cxtqd01iw5ijc" path="res://Scripts/Game/Gameplay.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://crh2gymddecs0" path="res://Scenes/GameOver.tscn" id="2"]
+[ext_resource type="Script" uid="uid://cko1t7vcrw4bx" path="res://Scripts/Game/Conductor.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://me0uhnxr5y6m" path="res://assets/gfx/banner0.png" id="4"]
+[ext_resource type="Script" uid="uid://bd8vmt84g2yjt" path="res://Scripts/Game/HealthBar.gd" id="5"]
+[ext_resource type="Texture2D" uid="uid://ci8mbago0ls2c" path="res://assets/gfx/blood.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cy6o1kc6ht1ax" path="res://assets/gfx/banner.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://clksxlt4kpd3y" path="res://assets/gfx/hidebutton.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://beth4ibqrbkel" path="res://assets/gfx/continue.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://cuc8noesajt0e" path="res://assets/gfx/exit.png" id="10"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_u8j7u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8j7u"]
+atlas = ExtResource("8")
+region = Rect2(48.014442, -0.029987335, 48.012764, 50.029167)
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_w5l26"]
+
+[node name="Gameplay" type="Control" unique_id=1833446699]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+game_over_scene = ExtResource("2")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=599582164]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand = true
+
+[node name="Conductor" type="Node" parent="." unique_id=921065360]
+script = ExtResource("3")
+
+[node name="HUD" type="Control" parent="." unique_id=282436331]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Banner" type="TextureRect" parent="HUD" unique_id=541469491]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("4")
+
+[node name="HealthBar" type="Control" parent="HUD" unique_id=546146184]
+layout_mode = 1
+anchors_preset = 0
+offset_right = 20.0
+offset_bottom = 16.0
+script = ExtResource("5")
+
+[node name="TextureRect" type="TextureRect" parent="HUD/HealthBar" unique_id=140842166]
+layout_mode = 0
+offset_right = 20.0
+offset_bottom = 16.0
+texture = ExtResource("6")
+
+[node name="Banner2" type="TextureRect" parent="HUD" unique_id=440410803]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("7")
+
+[node name="SongName" type="Label" parent="HUD" unique_id=1512088858]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -29.0
+offset_top = 2.0
+offset_right = 29.0
+offset_bottom = 30.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 20
+text = "World"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AutoplayLabel" type="Label" parent="HUD" unique_id=1987076967]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -7.5
+offset_bottom = 7.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 180
+text = "AUTO
+PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AutoplayOverlay" type="TextureRect" parent="HUD/AutoplayLabel" unique_id=1203764634]
+modulate = Color(0, 0, 0, 0.25882354)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.30900002
+anchor_right = 1.314
+anchor_bottom = 1.0
+offset_left = 153.264
+offset_right = -155.74402
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_u8j7u")
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=519038760]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -117.0
+offset_top = 4.0
+offset_right = -7.0
+offset_bottom = 27.0
+grow_horizontal = 0
+text = "000000000000"
+horizontal_alignment = 2
+
+[node name="NoteContainer" type="Control" parent="." unique_id=2052050995]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -372.0
+offset_top = 80.0
+offset_right = 372.0
+offset_bottom = 480.0
+grow_horizontal = 2
+
+[node name="BtnToggleNotes" type="TextureButton" parent="." unique_id=298909831]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.01875
+anchor_top = 0.96666664
+anchor_right = 0.01875
+anchor_bottom = 0.96666664
+offset_top = -50.0
+offset_right = 48.0
+grow_vertical = 0
+texture_normal = SubResource("AtlasTexture_u8j7u")
+metadata/_edit_use_anchors_ = true
+
+[node name="PauseMenu" type="Control" parent="." unique_id=291160508]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="fog" type="TextureRect" parent="PauseMenu" unique_id=2121399382]
+modulate = Color(0, 0, 0, 0.85490197)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_w5l26")
+
+[node name="pausedtext" type="Label" parent="PauseMenu" unique_id=444913242]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -57.0
+offset_top = -116.0
+offset_right = 59.0
+offset_bottom = -74.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "PAUSED"
+
+[node name="continue" type="TextureButton" parent="PauseMenu" unique_id=492195867]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 191.0
+offset_right = 373.0
+offset_bottom = 348.0
+texture_normal = ExtResource("9")
+
+[node name="exit" type="TextureButton" parent="PauseMenu" unique_id=931524566]
+layout_mode = 0
+offset_left = 425.0
+offset_top = 191.0
+offset_right = 582.0
+offset_bottom = 348.0
+texture_normal = ExtResource("10")
+
+[connection signal="pressed" from="BtnToggleNotes" to="." method="_on_btn_toggle_notes_pressed"]
+[connection signal="pressed" from="PauseMenu/continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="PauseMenu/exit" to="." method="_on_exit_pressed"]

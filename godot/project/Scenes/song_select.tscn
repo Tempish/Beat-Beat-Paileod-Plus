@@ -1,0 +1,783 @@
+[gd_scene format=3 uid="uid://jqxm3335lc20"]
+
+[ext_resource type="Script" uid="uid://6s5n4kgnktbf" path="res://Scripts/UI/SongSelect.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d05kphlsx6uhp" path="res://Songs/mv0/background.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c4o1u5bc0utod" path="res://assets/gfx/secret/b0.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dowgbepprujoy" path="res://assets/gfx/secret/b1.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dmgxr80g8wf0p" path="res://assets/gfx/secret/b2.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c516ujqvsa46w" path="res://assets/gfx/secret/b3.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://bbi3tjxq8e80r" path="res://assets/gfx/secret/b4.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cka3alsewrilg" path="res://assets/gfx/secret/b5.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://bmgiaj5csov4u" path="res://assets/gfx/secret/b6.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://xl6aogfa1cnf" path="res://assets/gfx/secret/b7.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://ck1om3jk6au2a" path="res://assets/gfx/secret/b8.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bwjh5a0kvxhfn" path="res://assets/gfx/secret/b9.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://u0kxaxpl6dwa" path="res://assets/gfx/secret/b10.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://cghx3lg5crymi" path="res://assets/gfx/basebackground.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://dnb3a73isfinn" path="res://assets/gfx/skin.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://bbnr37en0g0vo" path="res://assets/gfx/selectmode.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://wfx4h2iil2h8" path="res://Songs/mv0/icon.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://gv1t6quj0clp" path="res://assets/gfx/secret/i0.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://2ypvewsxmrga" path="res://assets/gfx/secret/i1.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://bcf06qoi85u85" path="res://assets/gfx/secret/i2.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://bpyri3npdanqp" path="res://assets/gfx/secret/i3.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://jko1t3s0u8t2" path="res://assets/gfx/secret/i4.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://4d42rfp7yy7b" path="res://assets/gfx/secret/i5.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://ewlysviayemp" path="res://assets/gfx/secret/i6.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://p7sr7ynabk3e" path="res://assets/gfx/secret/i7.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://c8su2v4lnw2f" path="res://assets/gfx/secret/i8.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://5wqwt7pjvg3c" path="res://assets/gfx/secret/i9.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://cyw3n068saddb" path="res://assets/gfx/secret/i10.png" id="28"]
+[ext_resource type="Script" uid="uid://bkfvqs4usx8y8" path="res://Scripts/UI/SongSelectButtons.gd" id="29"]
+[ext_resource type="Texture2D" uid="uid://dmng42uyvcrg8" path="res://assets/gfx/Start_game.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://cwn6l6oabsujs" path="res://assets/gfx/arrow.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://c130delavpn5m" path="res://assets/gfx/easy.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c423cf4y4okfx" path="res://assets/gfx/skinbutton.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://dm36h6m84iqal" path="res://assets/gfx/little_glass.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://ce6dfgd00llpf" path="res://assets/gfx/little_gold.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://f4twqci8ndbl" path="res://assets/gfx/little_metal.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://r0b4rmov4xmu" path="res://assets/gfx/little_white.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://bffy5vawnljsr" path="res://assets/gfx/little_wood.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://w11me44ofyk0" path="res://assets/gfx/autobutton.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://ckkn8kmowyf7m" path="res://assets/gfx/confrom.png" id="40"]
+[ext_resource type="Script" uid="uid://dks036ohdaetk" path="res://Scripts/UI/SelectSkin.gd" id="41"]
+[ext_resource type="Texture2D" uid="uid://7i71mdaoahgb" path="res://assets/gfx/buttonselect.png" id="42"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_xakx8"]
+
+[node name="SongSelect" type="Control" unique_id=1048105840]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+metadata/_edit_horizontal_guides_ = [81.0]
+
+[node name="Background" type="TextureRect" parent="." unique_id=646978170]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+
+[node name="LockMaskBG" type="GridContainer" parent="Background" unique_id=1402814918]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 7
+
+[node name="bg_0" type="TextureRect" parent="Background/LockMaskBG" unique_id=640113529]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="bg_1" type="TextureRect" parent="Background/LockMaskBG" unique_id=1358870631]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="bg_2" type="TextureRect" parent="Background/LockMaskBG" unique_id=2037213466]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="bg_3" type="TextureRect" parent="Background/LockMaskBG" unique_id=288476328]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="bg_4" type="TextureRect" parent="Background/LockMaskBG" unique_id=2116594212]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="bg_5" type="TextureRect" parent="Background/LockMaskBG" unique_id=996852203]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="bg_6" type="TextureRect" parent="Background/LockMaskBG" unique_id=1126043295]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="bg_7" type="TextureRect" parent="Background/LockMaskBG" unique_id=2050026780]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("7")
+expand_mode = 1
+
+[node name="bg_8" type="TextureRect" parent="Background/LockMaskBG" unique_id=925971878]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("7")
+expand_mode = 1
+
+[node name="bg_9" type="TextureRect" parent="Background/LockMaskBG" unique_id=1251940319]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("8")
+expand_mode = 1
+
+[node name="bg_10" type="TextureRect" parent="Background/LockMaskBG" unique_id=1878399072]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("9")
+expand_mode = 1
+
+[node name="bg_11" type="TextureRect" parent="Background/LockMaskBG" unique_id=585488092]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("10")
+expand_mode = 1
+
+[node name="bg_12" type="TextureRect" parent="Background/LockMaskBG" unique_id=159913433]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("7")
+expand_mode = 1
+
+[node name="bg_13" type="TextureRect" parent="Background/LockMaskBG" unique_id=1807695006]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("7")
+expand_mode = 1
+
+[node name="bg_14" type="TextureRect" parent="Background/LockMaskBG" unique_id=1300015332]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="bg_15" type="TextureRect" parent="Background/LockMaskBG" unique_id=768944005]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="bg_16" type="TextureRect" parent="Background/LockMaskBG" unique_id=470164112]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="bg_17" type="TextureRect" parent="Background/LockMaskBG" unique_id=221800328]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("13")
+expand_mode = 1
+
+[node name="bg_18" type="TextureRect" parent="Background/LockMaskBG" unique_id=1220803987]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="bg_19" type="TextureRect" parent="Background/LockMaskBG" unique_id=294253557]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="bg_20" type="TextureRect" parent="Background/LockMaskBG" unique_id=1550379044]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="UI" type="Control" parent="." unique_id=325385588]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SongList" type="Control" parent="UI" unique_id=535699394]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 348.0
+offset_top = 414.0
+offset_right = -348.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 0
+
+[node name="LayoutOverlay" type="TextureRect" parent="UI" unique_id=1928477335]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("14")
+
+[node name="SkinMode" type="TextureRect" parent="UI" unique_id=1880947540]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.90699995
+anchor_top = 0.15825
+anchor_right = 0.90699995
+anchor_bottom = 0.15825
+offset_left = -37.599976
+offset_top = -7.959999
+offset_right = 38.400024
+offset_bottom = 8.040001
+texture = ExtResource("15")
+metadata/_edit_use_anchors_ = true
+
+[node name="SelectMode" type="TextureRect" parent="UI" unique_id=1193791494]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.08950001
+anchor_top = 0.16033334
+anchor_right = 0.08950001
+anchor_bottom = 0.16033334
+offset_left = -37.600006
+offset_top = -7.959999
+offset_right = 38.399994
+offset_bottom = 8.040001
+texture = ExtResource("16")
+metadata/_edit_use_anchors_ = true
+
+[node name="CurrentCover" type="TextureRect" parent="UI" unique_id=1448523026]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.14875
+anchor_top = 0.225
+anchor_right = 0.50250006
+anchor_bottom = 0.54270834
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 16.99997
+offset_bottom = 17.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("17")
+metadata/_edit_use_anchors_ = true
+
+[node name="LockMaskCover" type="GridContainer" parent="UI/CurrentCover" unique_id=2024386347]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 7
+
+[node name="cv_0" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=241820279]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("18")
+expand_mode = 1
+
+[node name="cv_1" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1975004846]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("18")
+expand_mode = 1
+
+[node name="cv_2" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=818902107]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("19")
+expand_mode = 1
+
+[node name="cv_3" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1747765425]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("20")
+expand_mode = 1
+
+[node name="cv_4" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=825673672]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("21")
+expand_mode = 1
+
+[node name="cv_5" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=2053567923]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("18")
+expand_mode = 1
+
+[node name="cv_6" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=137324793]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("18")
+expand_mode = 1
+
+[node name="cv_7" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=360777853]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("22")
+expand_mode = 1
+
+[node name="cv_8" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=505652567]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("22")
+expand_mode = 1
+
+[node name="cv_9" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1482159497]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("23")
+expand_mode = 1
+
+[node name="cv_10" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1536807997]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("24")
+expand_mode = 1
+
+[node name="cv_11" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1176499859]
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("25")
+expand_mode = 1
+
+[node name="cv_12" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1007753059]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("22")
+expand_mode = 1
+
+[node name="cv_13" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=355409423]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("22")
+expand_mode = 1
+
+[node name="cv_14" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=2090904330]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("26")
+expand_mode = 1
+
+[node name="cv_15" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=2110507375]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("26")
+expand_mode = 1
+
+[node name="cv_16" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1600269339]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("27")
+expand_mode = 1
+
+[node name="cv_17" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=2007777595]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("28")
+expand_mode = 1
+
+[node name="cv_18" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=937193530]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("27")
+expand_mode = 1
+
+[node name="cv_19" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=1914844085]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("26")
+expand_mode = 1
+
+[node name="cv_20" type="TextureRect" parent="UI/CurrentCover/LockMaskCover" unique_id=745307046]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("26")
+expand_mode = 1
+
+[node name="DifficultyStars" type="Control" parent="UI" unique_id=1078845013]
+layout_mode = 1
+anchor_left = 0.18125
+anchor_top = 0.6354167
+anchor_right = 0.47125
+anchor_bottom = 0.6354167
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="ScorePanel" type="Control" parent="UI" unique_id=1685145813]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SongTitle" type="Label" parent="UI/ScorePanel" unique_id=2153976]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.319
+anchor_top = 0.134
+anchor_right = 0.319
+anchor_bottom = 0.134
+offset_left = -109.20001
+offset_top = -17.32
+offset_right = 109.79999
+offset_bottom = 17.68
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 25
+text = "AAA"
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="EasyScore" type="Label" parent="UI/ScorePanel" unique_id=1814668540]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.823
+anchor_top = 0.203125
+anchor_right = 0.823
+anchor_bottom = 0.203125
+offset_left = -59.400024
+offset_top = -11.5
+offset_right = 59.599976
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "100"
+horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="NormalScore" type="Label" parent="UI/ScorePanel" unique_id=2108265133]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.82400006
+anchor_top = 0.30729166
+anchor_right = 0.82400006
+anchor_bottom = 0.30729166
+offset_left = -59.200073
+offset_top = -11.5
+offset_right = 59.799927
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "100"
+horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="HardScore" type="Label" parent="UI/ScorePanel" unique_id=799625624]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.82400006
+anchor_top = 0.41145834
+anchor_right = 0.82400006
+anchor_bottom = 0.41145834
+offset_left = -59.200073
+offset_top = -11.5
+offset_right = 59.799927
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "100"
+horizontal_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Buttons" type="Control" parent="UI" unique_id=1334134175]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("29")
+
+[node name="BtnStart" type="TextureButton" parent="UI/Buttons" unique_id=835945383]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.744
+anchor_top = 0.66400003
+anchor_right = 0.744
+anchor_bottom = 0.66400003
+offset_left = -125.20001
+offset_top = -27.720032
+offset_right = 124.79999
+offset_bottom = 27.279968
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(125, 27)
+texture_normal = ExtResource("30")
+metadata/_edit_use_anchors_ = true
+
+[node name="BtnLeft" type="TextureButton" parent="UI/Buttons" unique_id=110673671]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -45.5
+offset_right = 55.0
+offset_bottom = 45.5
+grow_vertical = 2
+pivot_offset = Vector2(55, 44.5)
+texture_normal = ExtResource("31")
+flip_h = true
+
+[node name="BtnRight" type="TextureButton" parent="UI/Buttons" unique_id=1589725453]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -55.0
+offset_top = -45.5
+offset_bottom = 45.5
+grow_horizontal = 0
+grow_vertical = 2
+pivot_offset = Vector2(0, 44.5)
+texture_normal = ExtResource("31")
+
+[node name="DifficultyToggle" type="TextureButton" parent="UI/Buttons" unique_id=530748199]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.091000006
+anchor_top = 0.08400001
+anchor_right = 0.091000006
+anchor_bottom = 0.08400001
+offset_left = -34.800003
+offset_top = -34.320004
+offset_right = 34.199997
+offset_bottom = 34.679996
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("32")
+metadata/_edit_use_anchors_ = true
+
+[node name="BtnSkin" type="TextureButton" parent="UI/Buttons" unique_id=1528249095]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.90700006
+anchor_top = 0.08400001
+anchor_right = 0.90700006
+anchor_bottom = 0.08400001
+offset_left = -34.600037
+offset_top = -34.320004
+offset_right = 34.399963
+offset_bottom = 34.679996
+grow_horizontal = 0
+texture_normal = ExtResource("33")
+
+[node name="glass" type="TextureRect" parent="UI/Buttons/BtnSkin" unique_id=2144016994]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -34.5
+offset_top = -34.5
+offset_right = 34.5
+offset_bottom = 34.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("34")
+
+[node name="gold" type="TextureRect" parent="UI/Buttons/BtnSkin" unique_id=1261474358]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("35")
+
+[node name="metal" type="TextureRect" parent="UI/Buttons/BtnSkin" unique_id=932224800]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+texture = ExtResource("36")
+
+[node name="white" type="TextureRect" parent="UI/Buttons/BtnSkin" unique_id=1882120826]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("37")
+
+[node name="wood" type="TextureRect" parent="UI/Buttons/BtnSkin" unique_id=1399076785]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("38")
+
+[node name="AutoPlay" type="TextureRect" parent="UI/Buttons" unique_id=1780463138]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.814
+anchor_top = 0.49300003
+anchor_right = 0.814
+anchor_bottom = 0.49300003
+offset_left = -64.20001
+offset_top = -15.639999
+offset_right = 64.79999
+offset_bottom = 15.359985
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+texture = ExtResource("39")
+metadata/_edit_use_anchors_ = true
+
+[node name="CheckIcon" type="TextureRect" parent="UI/Buttons/AutoPlay" unique_id=764994248]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.89100003
+anchor_top = 0.5
+anchor_right = 0.89100003
+anchor_bottom = 0.5
+offset_left = -15.938972
+offset_top = -15.500004
+offset_right = 16.061028
+offset_bottom = 15.499996
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("40")
+metadata/_edit_use_anchors_ = true
+
+[node name="SelectSkin" type="Control" parent="." unique_id=955300203]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("41")
+
+[node name="BlackBackground" type="TextureRect" parent="SelectSkin" unique_id=303026817]
+modulate = Color(0, 0, 0, 0.6745098)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_xakx8")
+
+[node name="SkinsImage" type="TextureRect" parent="SelectSkin" unique_id=1839951226]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -316.5
+offset_top = -96.5
+offset_right = 316.5
+offset_bottom = 96.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+texture = ExtResource("42")
+
+[node name="CheckIcon" type="TextureRect" parent="SelectSkin" unique_id=117471106]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.21300001
+anchor_top = 0.63600004
+anchor_right = 0.21300001
+anchor_bottom = 0.63600004
+offset_left = -15.400009
+offset_top = -13.280029
+offset_right = 15.599991
+offset_bottom = 13.719971
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("40")
+metadata/_edit_use_anchors_ = true
+
+[node name="PreviewPlayer" type="AudioStreamPlayer" parent="." unique_id=1561121332]
+
+[connection signal="pressed" from="UI/Buttons/BtnStart" to="UI/Buttons" method="_on_btn_start_pressed"]
+[connection signal="pressed" from="UI/Buttons/BtnLeft" to="." method="_on_btn_left_pressed"]
+[connection signal="pressed" from="UI/Buttons/BtnRight" to="." method="_on_btn_right_pressed"]
