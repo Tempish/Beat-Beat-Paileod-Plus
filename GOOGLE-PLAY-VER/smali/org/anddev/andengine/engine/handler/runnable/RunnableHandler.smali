@@ -1,0 +1,149 @@
+###### Class org.anddev.andengine.engine.handler.runnable.RunnableHandler (org.anddev.andengine.engine.handler.runnable.RunnableHandler)
+.class public Lorg/anddev/andengine/engine/handler/runnable/RunnableHandler;
+.super Ljava/lang/Object;
+.source "RunnableHandler.java"
+
+# interfaces
+.implements Lorg/anddev/andengine/engine/handler/IUpdateHandler;
+
+
+# instance fields
+.field private final mRunnables:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList",
+            "<",
+            "Ljava/lang/Runnable;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 2
+
+    .prologue
+    .line 14
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 23
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lorg/anddev/andengine/engine/handler/runnable/RunnableHandler;->mRunnables:Ljava/util/ArrayList;
+
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public declared-synchronized onUpdate(F)V
+    .registers 6
+    .param p1, "pSecondsElapsed"    # F
+
+    .prologue
+    .line 39
+    monitor-enter p0
+
+    :try_start_1
+    iget-object v2, p0, Lorg/anddev/andengine/engine/handler/runnable/RunnableHandler;->mRunnables:Ljava/util/ArrayList;
+
+    .line 40
+    .local v2, "runnables":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Runnable;>;"
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    .line 41
+    .local v1, "runnableCount":I
+    add-int/lit8 v0, v1, -0x1
+
+    .local v0, "i":I
+    :goto_9
+    if-gez v0, :cond_10
+
+    .line 44
+    invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V
+    :try_end_e
+    .catchall {:try_start_1 .. :try_end_e} :catchall_1c
+
+    .line 45
+    monitor-exit p0
+
+    return-void
+
+    .line 42
+    :cond_10
+    :try_start_10
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Runnable;
+
+    invoke-interface {v3}, Ljava/lang/Runnable;->run()V
+    :try_end_19
+    .catchall {:try_start_10 .. :try_end_19} :catchall_1c
+
+    .line 41
+    add-int/lit8 v0, v0, -0x1
+
+    goto :goto_9
+
+    .line 39
+    .end local v0    # "i":I
+    .end local v1    # "runnableCount":I
+    .end local v2    # "runnables":Ljava/util/ArrayList;, "Ljava/util/ArrayList<Ljava/lang/Runnable;>;"
+    :catchall_1c
+    move-exception v3
+
+    monitor-exit p0
+
+    throw v3
+.end method
+
+.method public declared-synchronized postRunnable(Ljava/lang/Runnable;)V
+    .registers 3
+    .param p1, "pRunnable"    # Ljava/lang/Runnable;
+
+    .prologue
+    .line 57
+    monitor-enter p0
+
+    :try_start_1
+    iget-object v0, p0, Lorg/anddev/andengine/engine/handler/runnable/RunnableHandler;->mRunnables:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_6
+    .catchall {:try_start_1 .. :try_end_6} :catchall_8
+
+    .line 58
+    monitor-exit p0
+
+    return-void
+
+    .line 57
+    :catchall_8
+    move-exception v0
+
+    monitor-exit p0
+
+    throw v0
+.end method
+
+.method public reset()V
+    .registers 2
+
+    .prologue
+    .line 49
+    iget-object v0, p0, Lorg/anddev/andengine/engine/handler/runnable/RunnableHandler;->mRunnables:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
+
+    .line 50
+    return-void
+.end method

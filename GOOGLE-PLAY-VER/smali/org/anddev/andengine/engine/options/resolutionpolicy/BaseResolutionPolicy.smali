@@ -1,0 +1,59 @@
+###### Class org.anddev.andengine.engine.options.resolutionpolicy.BaseResolutionPolicy (org.anddev.andengine.engine.options.resolutionpolicy.BaseResolutionPolicy)
+.class public abstract Lorg/anddev/andengine/engine/options/resolutionpolicy/BaseResolutionPolicy;
+.super Ljava/lang/Object;
+.source "BaseResolutionPolicy.java"
+
+# interfaces
+.implements Lorg/anddev/andengine/engine/options/resolutionpolicy/IResolutionPolicy;
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .prologue
+    .line 12
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method protected static throwOnNotMeasureSpecEXACTLY(II)V
+    .registers 6
+    .param p0, "pWidthMeasureSpec"    # I
+    .param p1, "pHeightMeasureSpec"    # I
+
+    .prologue
+    const/high16 v2, 0x40000000    # 2.0f
+
+    .line 34
+    invoke-static {p0}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    move-result v1
+
+    .line 35
+    .local v1, "specWidthMode":I
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    move-result v0
+
+    .line 37
+    .local v0, "specHeightMode":I
+    if-ne v1, v2, :cond_e
+
+    if-eq v0, v2, :cond_16
+
+    .line 38
+    :cond_e
+    new-instance v2, Ljava/lang/IllegalStateException;
+
+    const-string v3, "This IResolutionPolicy requires MeasureSpec.EXACTLY ! That means "
+
+    invoke-direct {v2, v3}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+
+    .line 40
+    :cond_16
+    return-void
+.end method

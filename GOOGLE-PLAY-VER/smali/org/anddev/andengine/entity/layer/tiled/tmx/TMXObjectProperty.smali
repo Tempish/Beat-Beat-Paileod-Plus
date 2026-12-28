@@ -1,0 +1,18 @@
+###### Class org.anddev.andengine.entity.layer.tiled.tmx.TMXObjectProperty (org.anddev.andengine.entity.layer.tiled.tmx.TMXObjectProperty)
+.class public Lorg/anddev/andengine/entity/layer/tiled/tmx/TMXObjectProperty;
+.super Lorg/anddev/andengine/entity/layer/tiled/tmx/TMXProperty;
+.source "TMXObjectProperty.java"
+
+
+# direct methods
+.method public constructor <init>(Lorg/xml/sax/Attributes;)V
+    .registers 2
+    .param p1, "pAttributes"    # Lorg/xml/sax/Attributes;
+
+    .prologue
+    .line 26
+    invoke-direct {p0, p1}, Lorg/anddev/andengine/entity/layer/tiled/tmx/TMXProperty;-><init>(Lorg/xml/sax/Attributes;)V
+
+    .line 27
+    return-void
+.end method

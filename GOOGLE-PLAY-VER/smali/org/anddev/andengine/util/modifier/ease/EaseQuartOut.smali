@@ -1,0 +1,88 @@
+###### Class org.anddev.andengine.util.modifier.ease.EaseQuartOut (org.anddev.andengine.util.modifier.ease.EaseQuartOut)
+.class public Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+.super Ljava/lang/Object;
+.source "EaseQuartOut.java"
+
+# interfaces
+.implements Lorg/anddev/andengine/util/modifier/ease/IEaseFunction;
+
+
+# static fields
+.field private static INSTANCE:Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    .prologue
+    .line 26
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 28
+    return-void
+.end method
+
+.method public static getInstance()Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+    .registers 1
+
+    .prologue
+    .line 31
+    sget-object v0, Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;->INSTANCE:Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+
+    if-nez v0, :cond_b
+
+    .line 32
+    new-instance v0, Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+
+    invoke-direct {v0}, Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;-><init>()V
+
+    sput-object v0, Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;->INSTANCE:Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+
+    .line 34
+    :cond_b
+    sget-object v0, Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;->INSTANCE:Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;
+
+    return-object v0
+.end method
+
+.method public static getValue(F)F
+    .registers 4
+    .param p0, "pPercentage"    # F
+
+    .prologue
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    .line 55
+    sub-float v0, p0, v2
+
+    .line 56
+    .local v0, "t":F
+    mul-float v1, v0, v0
+
+    mul-float/2addr v1, v0
+
+    mul-float/2addr v1, v0
+
+    sub-float v1, v2, v1
+
+    return v1
+.end method
+
+
+# virtual methods
+.method public getPercentage(FF)F
+    .registers 4
+    .param p1, "pSecondsElapsed"    # F
+    .param p2, "pDuration"    # F
+
+    .prologue
+    .line 47
+    div-float v0, p1, p2
+
+    invoke-static {v0}, Lorg/anddev/andengine/util/modifier/ease/EaseQuartOut;->getValue(F)F
+
+    move-result v0
+
+    return v0
+.end method

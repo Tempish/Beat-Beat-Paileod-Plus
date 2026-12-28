@@ -1,0 +1,191 @@
+###### Class org.anddev.andengine.audio.BaseAudioEntity (org.anddev.andengine.audio.BaseAudioEntity)
+.class public abstract Lorg/anddev/andengine/audio/BaseAudioEntity;
+.super Ljava/lang/Object;
+.source "BaseAudioEntity.java"
+
+# interfaces
+.implements Lorg/anddev/andengine/audio/IAudioEntity;
+
+
+# instance fields
+.field private final mAudioManager:Lorg/anddev/andengine/audio/IAudioManager;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/anddev/andengine/audio/IAudioManager",
+            "<+",
+            "Lorg/anddev/andengine/audio/IAudioEntity;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field protected mLeftVolume:F
+
+.field protected mRightVolume:F
+
+
+# direct methods
+.method public constructor <init>(Lorg/anddev/andengine/audio/IAudioManager;)V
+    .registers 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/anddev/andengine/audio/IAudioManager",
+            "<+",
+            "Lorg/anddev/andengine/audio/IAudioEntity;",
+            ">;)V"
+        }
+    .end annotation
+
+    .prologue
+    .local p1, "pAudioManager":Lorg/anddev/andengine/audio/IAudioManager;, "Lorg/anddev/andengine/audio/IAudioManager<+Lorg/anddev/andengine/audio/IAudioEntity;>;"
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    .line 28
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 21
+    iput v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mLeftVolume:F
+
+    .line 22
+    iput v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mRightVolume:F
+
+    .line 29
+    iput-object p1, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mAudioManager:Lorg/anddev/andengine/audio/IAudioManager;
+
+    .line 30
+    return-void
+.end method
+
+
+# virtual methods
+.method public getActualLeftVolume()F
+    .registers 3
+
+    .prologue
+    .line 41
+    iget v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mLeftVolume:F
+
+    invoke-virtual {p0}, Lorg/anddev/andengine/audio/BaseAudioEntity;->getMasterVolume()F
+
+    move-result v1
+
+    mul-float/2addr v0, v1
+
+    return v0
+.end method
+
+.method public getActualRightVolume()F
+    .registers 3
+
+    .prologue
+    .line 45
+    iget v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mRightVolume:F
+
+    invoke-virtual {p0}, Lorg/anddev/andengine/audio/BaseAudioEntity;->getMasterVolume()F
+
+    move-result v1
+
+    mul-float/2addr v0, v1
+
+    return v0
+.end method
+
+.method protected getAudioManager()Lorg/anddev/andengine/audio/IAudioManager;
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lorg/anddev/andengine/audio/IAudioManager",
+            "<+",
+            "Lorg/anddev/andengine/audio/IAudioEntity;",
+            ">;"
+        }
+    .end annotation
+
+    .prologue
+    .line 37
+    iget-object v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mAudioManager:Lorg/anddev/andengine/audio/IAudioManager;
+
+    return-object v0
+.end method
+
+.method public getLeftVolume()F
+    .registers 2
+
+    .prologue
+    .line 63
+    iget v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mLeftVolume:F
+
+    return v0
+.end method
+
+.method protected getMasterVolume()F
+    .registers 2
+
+    .prologue
+    .line 49
+    iget-object v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mAudioManager:Lorg/anddev/andengine/audio/IAudioManager;
+
+    invoke-interface {v0}, Lorg/anddev/andengine/audio/IAudioManager;->getMasterVolume()F
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public getRightVolume()F
+    .registers 2
+
+    .prologue
+    .line 68
+    iget v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mRightVolume:F
+
+    return v0
+.end method
+
+.method public getVolume()F
+    .registers 3
+
+    .prologue
+    .line 58
+    iget v0, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mLeftVolume:F
+
+    iget v1, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mRightVolume:F
+
+    add-float/2addr v0, v1
+
+    const/high16 v1, 0x3f000000    # 0.5f
+
+    mul-float/2addr v0, v1
+
+    return v0
+.end method
+
+.method public final setVolume(F)V
+    .registers 2
+    .param p1, "pVolume"    # F
+
+    .prologue
+    .line 73
+    invoke-virtual {p0, p1, p1}, Lorg/anddev/andengine/audio/BaseAudioEntity;->setVolume(FF)V
+
+    .line 74
+    return-void
+.end method
+
+.method public setVolume(FF)V
+    .registers 3
+    .param p1, "pLeftVolume"    # F
+    .param p2, "pRightVolume"    # F
+
+    .prologue
+    .line 78
+    iput p1, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mLeftVolume:F
+
+    .line 79
+    iput p2, p0, Lorg/anddev/andengine/audio/BaseAudioEntity;->mRightVolume:F
+
+    .line 80
+    return-void
+.end method

@@ -1,0 +1,18 @@
+###### Class org.anddev.andengine.entity.layer.tiled.tmx.TMXTiledMapProperty (org.anddev.andengine.entity.layer.tiled.tmx.TMXTiledMapProperty)
+.class public Lorg/anddev/andengine/entity/layer/tiled/tmx/TMXTiledMapProperty;
+.super Lorg/anddev/andengine/entity/layer/tiled/tmx/TMXProperty;
+.source "TMXTiledMapProperty.java"
+
+
+# direct methods
+.method public constructor <init>(Lorg/xml/sax/Attributes;)V
+    .registers 2
+    .param p1, "pAttributes"    # Lorg/xml/sax/Attributes;
+
+    .prologue
+    .line 26
+    invoke-direct {p0, p1}, Lorg/anddev/andengine/entity/layer/tiled/tmx/TMXProperty;-><init>(Lorg/xml/sax/Attributes;)V
+
+    .line 27
+    return-void
+.end method

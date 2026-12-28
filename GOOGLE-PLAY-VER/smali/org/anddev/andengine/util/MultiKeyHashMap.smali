@@ -1,0 +1,195 @@
+###### Class org.anddev.andengine.util.MultiKeyHashMap (org.anddev.andengine.util.MultiKeyHashMap)
+.class public Lorg/anddev/andengine/util/MultiKeyHashMap;
+.super Ljava/util/HashMap;
+.source "MultiKeyHashMap.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/util/HashMap",
+        "<",
+        "Lorg/anddev/andengine/util/MultiKey",
+        "<TK;>;TV;>;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final serialVersionUID:J = -0x56e8aef2c276d562L
+
+
+# direct methods
+.method public constructor <init>()V
+    .registers 1
+
+    .prologue
+    .line 13
+    .local p0, "this":Lorg/anddev/andengine/util/MultiKeyHashMap;, "Lorg/anddev/andengine/util/MultiKeyHashMap<TK;TV;>;"
+    invoke-direct {p0}, Ljava/util/HashMap;-><init>()V
+
+    return-void
+.end method
+
+.method private isEqualKey([Ljava/lang/Object;[Ljava/lang/Object;)Z
+    .registers 9
+    .param p1, "pKeysA"    # [Ljava/lang/Object;
+    .param p2, "pKeysB"    # [Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([TK;[TK;)Z"
+        }
+    .end annotation
+
+    .prologue
+    .local p0, "this":Lorg/anddev/andengine/util/MultiKeyHashMap;, "Lorg/anddev/andengine/util/MultiKeyHashMap<TK;TV;>;"
+    const/4 v3, 0x0
+
+    .line 55
+    array-length v4, p1
+
+    array-length v5, p2
+
+    if-eq v4, v5, :cond_6
+
+    .line 72
+    :cond_5
+    :goto_5
+    return v3
+
+    .line 58
+    :cond_6
+    const/4 v0, 0x0
+
+    .local v0, "i":I
+    :goto_7
+    array-length v4, p1
+
+    if-lt v0, v4, :cond_c
+
+    .line 72
+    const/4 v3, 0x1
+
+    goto :goto_5
+
+    .line 59
+    :cond_c
+    aget-object v1, p1, v0
+
+    .line 60
+    .local v1, "keyA":Ljava/lang/Object;, "TK;"
+    aget-object v2, p2, v0
+
+    .line 61
+    .local v2, "keyB":Ljava/lang/Object;, "TK;"
+    if-nez v1, :cond_17
+
+    .line 62
+    if-nez v2, :cond_5
+
+    .line 58
+    :cond_14
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_7
+
+    .line 66
+    :cond_17
+    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    goto :goto_5
+.end method
+
+
+# virtual methods
+.method public varargs get([Ljava/lang/Object;)Ljava/lang/Object;
+    .registers 7
+    .param p1, "pKeys"    # [Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([TK;)TV;"
+        }
+    .end annotation
+
+    .prologue
+    .line 33
+    .local p0, "this":Lorg/anddev/andengine/util/MultiKeyHashMap;, "Lorg/anddev/andengine/util/MultiKeyHashMap<TK;TV;>;"
+    invoke-static {p1}, Lorg/anddev/andengine/util/MultiKey;->hash([Ljava/lang/Object;)I
+
+    move-result v2
+
+    .line 35
+    .local v2, "hashCode":I
+    invoke-virtual {p0}, Lorg/anddev/andengine/util/MultiKeyHashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    .line 36
+    .local v3, "it":Ljava/util/Iterator;, "Ljava/util/Iterator<Ljava/util/Map$Entry<Lorg/anddev/andengine/util/MultiKey<TK;>;TV;>;>;"
+    :cond_c
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-nez v4, :cond_14
+
+    .line 43
+    const/4 v4, 0x0
+
+    :goto_13
+    return-object v4
+
+    .line 37
+    :cond_14
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    .line 38
+    .local v0, "entry":Ljava/util/Map$Entry;, "Ljava/util/Map$Entry<Lorg/anddev/andengine/util/MultiKey<TK;>;TV;>;"
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lorg/anddev/andengine/util/MultiKey;
+
+    .line 39
+    .local v1, "entryKey":Lorg/anddev/andengine/util/MultiKey;, "Lorg/anddev/andengine/util/MultiKey<TK;>;"
+    invoke-virtual {v1}, Lorg/anddev/andengine/util/MultiKey;->hashCode()I
+
+    move-result v4
+
+    if-ne v4, v2, :cond_c
+
+    invoke-virtual {v1}, Lorg/anddev/andengine/util/MultiKey;->getKeys()[Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-direct {p0, v4, p1}, Lorg/anddev/andengine/util/MultiKeyHashMap;->isEqualKey([Ljava/lang/Object;[Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_c
+
+    .line 40
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v4
+
+    goto :goto_13
+.end method
